@@ -1,4 +1,5 @@
 package cn.clbox.toolbox
+import android.view.ViewGroup.LayoutParams
 
 import android.app.Activity
 import android.app.ActivityManager

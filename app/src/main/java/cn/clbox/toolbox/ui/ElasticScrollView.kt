@@ -14,7 +14,7 @@ class ElasticScrollView(context: Context) : ScrollView(context) {
     private val maxPull = 28f * resources.displayMetrics.density
 
     init {
-        fillViewport = true
+        isFillViewport = true
         overScrollMode = View.OVER_SCROLL_NEVER
     }
 
