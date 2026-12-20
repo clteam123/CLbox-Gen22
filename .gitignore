@@ -1,0 +1,14 @@
+# Gradle / Android Studio
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local secrets, signing keys and captures
+*.jks
+*.keystore
+*.pcap
+*.pcapng
